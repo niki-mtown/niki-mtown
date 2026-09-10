@@ -9,17 +9,17 @@ Working in automotive electronics manufacturing at MELECS, moving into hardware 
 
 ### Projects · [mx-town](https://github.com/mx-town)
 
-🎹 [**Korg Manager**](https://github.com/mx-town/korg-manager) — Desktop app for Korg Electribe synthesizers · Electron · 240 tests
+ [**Korg Manager**](https://github.com/mx-town/korg-manager) — Desktop app for Korg Electribe synthesizers · Electron · 240 tests
 
-🌡️ [**TempCTRL**](https://github.com/mx-town/Arduino-temp-ctrl) — Arduino temperature controller + browser HMI dashboard
+ [**TempCTRL**](https://github.com/mx-town/Arduino-temp-ctrl) — Arduino temperature controller + browser HMI dashboard
 
-🎰 [**Roulette**](https://github.com/mx-town/rpi-roulette) — Raspberry Pi roulette machine · LED matrix · Flask · 3D-printed housing
+ [**Roulette**](https://github.com/mx-town/rpi-roulette) — Raspberry Pi roulette machine · LED matrix · Flask · 3D-printed housing
 
-📝 [**LAP Quiz**](https://github.com/mx-town/lap-quiz) — Apprenticeship exam prep · [live →](https://lap-quiz.vercel.app)
+ [**LAP Quiz**](https://github.com/mx-town/lap-quiz) — Apprenticeship exam prep · [live →](https://lap-quiz.vercel.app)
 
-📖 [**LAP Dashboard**](https://github.com/mx-town/lap-dashboard) — Electrical engineering lexicon · [live →](https://lap-dashboard.vercel.app)
+ [**LAP Dashboard**](https://github.com/mx-town/lap-dashboard) — Electrical engineering lexicon · [live →](https://lap-dashboard.vercel.app)
 
-💰 [**Fintrackr**](https://github.com/mx-town/Fintrackr) — Offline finance tracker · Next.js · SQLite
+ [**Fintrackr**](https://github.com/mx-town/Fintrackr) — Offline finance tracker · Next.js · SQLite
 
 ---
 
