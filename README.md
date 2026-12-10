@@ -3,7 +3,7 @@
 
 Hardware developer from Austria — building things from PCB design to embedded firmware to web apps.
 
-Working in automotive electronics manufacturing at MELECS, moving into hardware development. Currently finishing my Matura in Electrical Engineering.
+Working in automotive electronics manufacturing at MELECS, moving into hardware development. Currently studying Electrical Engineering.
 
 ---
 
